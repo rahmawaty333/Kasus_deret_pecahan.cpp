@@ -39,11 +39,5 @@ int main() {
 
     double rataRata = totalNilai / n;
 
-    cout << fixed << setprecision(2);
-    cout << "\n=== Rekapitulasi Nilai Ujian ===" << endl;
-    cout << "Nilai Rata-rata Kelas: " << rataRata << endl;
-    cout << "Nilai Tertinggi: " << nilaiTertinggi << endl;
-    cout << "Jumlah Mahasiswa yang Lulus: " << jumlahLulus << endl;
-
     return 0;
 }
